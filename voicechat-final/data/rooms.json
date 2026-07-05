@@ -1,0 +1,27 @@
+{
+  "rooms": {
+    "851ac231": {
+      "ownerEmail": null,
+      "banned": [],
+      "channels": {
+        "general": {
+          "name": "General"
+        }
+      }
+    },
+    "f6d77f78": {
+      "ownerEmail": "a@",
+      "banned": [],
+      "channels": {
+        "general": {
+          "name": "General"
+        }
+      }
+    }
+  },
+  "ownerRooms": {
+    "a@": "f6d77f78"
+  },
+  "accounts": {},
+  "usernameOwners": {}
+}
