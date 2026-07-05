@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roomline</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- JOIN SCREEN -->
+  <div id="join-screen" class="screen">
+    <div class="card">
+      <h1>Roomline</h1>
+      <p class="sub">Enter your details to join.</p>
+      <input id="username" type="text" placeholder="Username" maxlength="24">
+      <input id="email" type="email" placeholder="Email">
+      <button id="join-btn">Continue</button>
+      <p id="join-error" class="error"></p>
+    </div>
+  </div>
+
+  <!-- ROOM SCREEN -->
+  <div id="room-screen" class="screen hidden">
+    <header class="topbar">
+      <div class="room-info">
+        <span class="dot"></span>
+        <span id="room-label">Room</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="mute-btn" class="mute-btn hidden">🎤 Mute</button>
+        <button id="share-btn">Copy invite link</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="channel-header">
+          <h3>Voice channels</h3>
+          <button id="add-channel-btn" class="hidden" title="New channel">+</button>
+        </div>
+        <ul id="channel-list"></ul>
+
+        <h3>Members</h3>
+        <ul id="user-list"></ul>
+      </aside>
+
+      <main class="chat">
+        <div id="messages" class="messages"></div>
+        <form id="chat-form" class="chat-input">
+          <input id="chat-input" type="text" placeholder="Message the room…" autocomplete="off">
+          <button type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+  </div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
